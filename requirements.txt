@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+boto3
+pymongo[srv]
+python-dotenv
+requests
+numpy   
+streamlit_autorefresh
